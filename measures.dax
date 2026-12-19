@@ -1,0 +1,8 @@
+Net Sales = SUM(dw_fact_sales[net_sales])
+Gross Sales = SUM(dw_fact_sales[gross_sales])
+Units Sold = SUM(dw_fact_sales[quantity])
+Orders = DISTINCTCOUNT(dw_fact_sales[order_id])
+Average Order Value = DIVIDE([Net Sales], [Orders])
+Average Unit Price = AVERAGE(dw_fact_sales[unit_price])
+Discount Amount = [Gross Sales] - [Net Sales]
+Net Sales YoY = CALCULATE([Net Sales], SAMEPERIODLASTYEAR(dw_dim_date[full_date]))

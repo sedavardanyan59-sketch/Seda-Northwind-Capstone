@@ -1,0 +1,33 @@
+{
+  "name": "Seda Northwind Modern",
+  "dataColors": [
+    "#173F5F",
+    "#20639B",
+    "#3CAEA3",
+    "#F6D55C",
+    "#ED553B",
+    "#7A5195",
+    "#FFA600"
+  ],
+  "background": "#F7F9FC",
+  "foreground": "#17324D",
+  "tableAccent": "#20639B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Aptos Display",
+            "fontSize": 14,
+            "fontColor": {
+              " solid": {
+                "color": "#173F5F"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
